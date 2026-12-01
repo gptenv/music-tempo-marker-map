@@ -1,0 +1,36 @@
+{
+  "request": {
+    "changes": [
+      {
+        "beat": 0,
+        "bpm": 120
+      },
+      {
+        "beat": 4,
+        "bpm": 60
+      }
+    ],
+    "markers": [
+      {
+        "id": "downbeat",
+        "beat": 6
+      },
+      {
+        "id": "pickup",
+        "beat": 1.5
+      }
+    ]
+  },
+  "result": {
+    "markers": [
+      {
+        "id": "downbeat",
+        "elapsed_ms": 4000
+      },
+      {
+        "id": "pickup",
+        "elapsed_ms": 750
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "changes": {
+      "minItems": 1,
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "beat": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000
+          },
+          "bpm": {
+            "type": "number",
+            "minimum": 10,
+            "maximum": 500
+          }
+        },
+        "required": [
+          "beat",
+          "bpm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "markers": {
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "beat": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000
+          }
+        },
+        "required": [
+          "id",
+          "beat"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "changes",
+    "markers"
+  ],
+  "additionalProperties": false
+}
